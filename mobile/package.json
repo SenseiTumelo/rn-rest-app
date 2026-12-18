@@ -4,6 +4,9 @@
   "main": "expo-router/entry",
   "dependencies": {
     "@expo/ui": "~58.2.0",
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@reduxjs/toolkit": "^2.16.0",
     "expo": "~58.1.4",
     "expo-constants": "~58.0.16",
     "expo-device": "~58.0.5",
@@ -17,6 +20,7 @@
     "expo-symbols": "~58.0.5",
     "expo-system-ui": "~58.0.7",
     "expo-web-browser": "~58.1.0",
+    "nativewind": "^4.2.7",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-native": "0.88.2",
@@ -25,7 +29,10 @@
     "react-native-safe-area-context": "~5.11.1",
     "react-native-screens": "~4.31.0",
     "react-native-web": "~0.21.4",
-    "react-native-worklets": "0.13.3"
+    "react-native-worklets": "0.13.3",
+    "react-redux": "^9.3.1",
+    "redux-persist": "^6.0.0",
+    "tailwindcss": "^3.4.19"
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
